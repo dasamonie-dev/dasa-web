@@ -109,7 +109,7 @@ export const Footer = () => {
             {/* Address */}
             <div className="mt-8 space-y-1 text-white/70 lg:text-xl">
               
-              <p>Block SB3, Flat 16, NNPC Area 11, Garki-Abuja*</p>
+              <p>2nd Floor, 21 Blantyre Crescent, beside Barcelona Hotels, off Adetokunbo Ademola Crescent, Wuse II, Abuja 234091, Federal Capital Territory.</p>
             </div>
 
             {/* Newsletter Section inside left group */}
