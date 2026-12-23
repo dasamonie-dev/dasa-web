@@ -303,7 +303,7 @@ export const StaffRegistrationForm = () => {
       console.log('body,', body)
 
       const res = await fetch(
-        'https://dev-staging-apis.dasafoxx.com/auth/api/account-manager/staff/register',
+        'https://dev-staging-apis.dasafoxx.com/auth/api/auth/account-manager/staff/register',
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
